@@ -1,0 +1,11 @@
+# One private directory and one IPC endpoint per instance.
+name = "workstation-a"
+# data_dir = "./srvx-data"
+listen = "0.0.0.0:23001"
+no_discovery = false
+no_quic = false
+centralized = false
+
+# Use an address reachable by the other devices on multi-homed machines.
+# advertise = "192.0.2.10:23001"
+# endpoint = "/absolute/path/to/private/srvx.sock"

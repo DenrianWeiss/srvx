@@ -1,0 +1,6 @@
+file(READ "${SRVX_HEADER}" header)
+file(READ "${SRVX_SOURCE}" source)
+string(REPLACE "#include \"srvx.h\"" "${header}" source "${source}")
+file(READ "${CMAKE_CURRENT_LIST_DIR}/windows.inc" windows)
+string(REPLACE "#include \"windows.inc\"" "${windows}" source "${source}")
+file(WRITE "${SRVX_OUTPUT}" "${source}")
